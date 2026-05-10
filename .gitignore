@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+
+# Databricks
+.databricks/
+dbfs/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VSCode / JetBrains
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# MLflow local artifacts
+mlruns/
+
+# Spark
+spark-warehouse/
+
+# Temporary files
+tmp/
+temp/
+
+# Draw.io backups
+*.bak
+
+# Terraform (if later added)
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Generated data
+data/generated/
+data/raw/
+
+# Azure local configs
+.azure/
+
+# Local exports
+exports/
+screenshots/
+recordings/
