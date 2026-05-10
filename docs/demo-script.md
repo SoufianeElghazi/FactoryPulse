@@ -22,7 +22,7 @@ Synthetic manufacturing datasets are generated locally and uploaded into Azure D
 A local Python IoT simulator sends machine telemetry events to Azure Event Hubs. Databricks Structured Streaming consumes these events and stores them as Delta tables governed by Unity Catalog.
 
 ## 5. Dashboard Layer
-![Dashboard](/architecture/dashboard.png)
+![Dashboard](dashboard.png)
 
 Databricks AI/BI Dashboards visualize:
 - machine health
